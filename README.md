@@ -1,10 +1,6 @@
 <h1 align="center">🚀 Hi there! I'm Edu "Zumber" Guerreiro</h1>
 <h3 align="center">Computer Engineering student | COO @ QuyroTech | Passionate about tech, data & innovation</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zumber&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
