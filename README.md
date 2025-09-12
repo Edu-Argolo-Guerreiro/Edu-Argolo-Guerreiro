@@ -32,15 +32,29 @@
 
 ---
 
-### 🎵 Now Playing
-<p align="center">
-  <a href="https://open.spotify.com/user/vontsxsn5rc7gbahvtrskm8ej">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=vontsxsn5rc7gbahvtrskm8ej&cover_image=true&theme=default&show_offline=false&background_color=121212" />
-  </a>
-  <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="400">
-</p>
-
-</p>
+<table>
+  <tr>
+    <td>
+      <a href="https://open.spotify.com/user/vontsxsn5rc7gbahvtrskm8ej">
+        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=vontsxsn5rc7gbahvtrskm8ej&cover_image=true&theme=default&show_offline=false&background_color=121212"/>
+      </a>///
+    </td>
+    <td width="250"> 
+      &nbsp;
+    </td>
+    <td>
+      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="400">
+    </td>
+  </tr>
+</table>
 
 ---
+
+<div align="center">
+  <h3>* GitHub Stats *</h3>
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=Edu-Argolo-Guerreiro&show_icons=true&theme=tokyonight&title_color=9b59b6&icon_color=9b59b6&text_color=ffffff&bg_color=0d1117" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edu-Argolo-Guerreiro&layout=compact&theme=tokyonight&title_color=9b59b6&text_color=ffffff&bg_color=0d1117">
+</div>
+
+
