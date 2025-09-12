@@ -32,18 +32,6 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zumber&show_icons=true&theme=radical" alt="stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zumber&layout=compact&theme=radical" alt="langs" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zumber&theme=radical" alt="streak"/>
-</p>
-
----
-
 ### 🎵 Now Playing
 <p align="center">
   <a href="https://open.spotify.com/user/vontsxsn5rc7gbahvtrskm8ej">
